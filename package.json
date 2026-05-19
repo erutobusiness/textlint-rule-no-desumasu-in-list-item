@@ -20,6 +20,10 @@
     "index.js",
     "README.md"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eruto-lint/textlint-rule-no-desumasu-in-list-item.git"
+  },
   "author": "",
   "license": "MIT",
   "engines": {
